@@ -1,7 +1,12 @@
-.remot# Firebase Studio
+# Number Converter Application
+A Next.js web application that converts numbers between binary, decimal, and hexadecimal formats.
 
-This is a NextJS starter in Firebase Studio.
+## Technology Stack
+- **Next.js 13+**
+- **React**
+- **Node.js 18+**
 
-To get started, take a look at src/app/page.tsx.
-
-FInd the solution of Lab9 
+## Local Development
+### Installation
+```bash
+npm install
